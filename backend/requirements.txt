@@ -1,0 +1,17 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.9.2
+pydantic-settings==2.1.0
+pymongo==4.6.2
+python-dotenv==1.0.1
+openai==1.12.0
+httpx==0.26.0
+twilio==8.12.0
+websockets==12.0 
+vapi_server_sdk==1.5.0
+google-auth-oauthlib==1.1.0
+google-auth-httplib2==0.1.1
+google-api-python-client==2.108.0
+pytz==2023.3
+python-multipart==0.0.6
+PyMuPDF==1.26.0
